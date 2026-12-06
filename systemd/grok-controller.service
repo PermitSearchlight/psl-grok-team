@@ -1,0 +1,7 @@
+[Unit]
+Description=Grok controller tick (paces held -> requests)
+
+[Service]
+Type=oneshot
+Environment=GC_BASE=%h/app/jobs
+ExecStart=/usr/bin/python3 %h/app/patterns/grok_controller/grok_controller.py tick

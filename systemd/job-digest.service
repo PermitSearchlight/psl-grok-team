@@ -1,0 +1,10 @@
+[Unit]
+Description=Status-file digest (zero bot cost)
+
+[Service]
+Type=oneshot
+Environment=STATUS_DIR=%h/app/ops/status
+Environment=CADENCE_CONF=%h/app/ops/job_cadence.conf
+# NOTIFY_CMD, if you use one, comes from a root-only EnvironmentFile, never from this repo:
+EnvironmentFile=-%h/.config/app/secrets.env
+ExecStart=/usr/bin/python3 %h/app/patterns/digest/job_digest.py

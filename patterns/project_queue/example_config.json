@@ -1,0 +1,9 @@
+{
+  "watcher_bot": "watcher",
+  "wake_paths": {
+    "owner-bot": { "route": true, "enabled": true },
+    "desk-a":    { "route": true, "enabled": true },
+    "desk-b":    { "route": true, "enabled": false },
+    "watcher":   { "route": true, "enabled": true }
+  }
+}

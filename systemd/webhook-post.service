@@ -1,0 +1,9 @@
+[Unit]
+Description=Send released jobs to the Grok automation webhook
+
+[Service]
+Type=oneshot
+Environment=GC_BASE=%h/app/jobs
+# GROK_AUTOMATION_WEBHOOK_URL and GROK_AUTOMATION_TOKEN come from a private EnvironmentFile:
+EnvironmentFile=%h/.config/app/secrets.env
+ExecStart=/usr/bin/python3 %h/app/patterns/webhook_gate/webhook_post.py

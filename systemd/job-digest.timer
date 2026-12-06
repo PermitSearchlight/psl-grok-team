@@ -1,0 +1,9 @@
+[Unit]
+Description=Run the digest every 15 minutes (stale limit = 1.5 x the slowest job's interval)
+
+[Timer]
+OnCalendar=*-*-* *:00/15:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

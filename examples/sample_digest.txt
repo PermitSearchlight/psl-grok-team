@@ -1,0 +1,2 @@
+PROBLEMS=1 2030-01-08T12:00:00Z 4 jobs DONE=1 FAIL=1 OK=2
+- feed-pull: FAIL: 2 of 10 pages returned HTTP 500

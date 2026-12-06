@@ -1,0 +1,8 @@
+[Unit]
+Description=Example scheduled job that writes a one-line status file
+
+[Service]
+Type=oneshot
+Environment=STATUS_DIR=%h/app/ops/status
+ExecStart=/usr/bin/bash %h/app/ops/example_job.sh
+Nice=10
