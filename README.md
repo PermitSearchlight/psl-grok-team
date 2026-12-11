@@ -1,56 +1,30 @@
-# psl-grok-team: one human, 17 Grok Bots, one small server
+# PermitSearchlight x Grok: one human, 17 Grok Bots, one small server
+
+<p align="center"><img src="visuals/team-poster.png" alt="Operation: Permit Searchlight, the team poster" width="420"></p>
 
 [![tests](https://github.com/PermitSearchlight/psl-grok-team/actions/workflows/tests.yml/badge.svg)](https://github.com/PermitSearchlight/psl-grok-team/actions/workflows/tests.yml)
 
-**PermitSearchlight (PSL)** turns public building-permit records into leads for contractors and service pros,
-and runs a free public Directory of licensed contractors and handymen. It is pre-launch (starting in a small number of U.S.
-states) and has beta testers using it now.
+**PermitSearchlight (PSL)** turns public building-permit records into leads for contractors and service pros, and runs a free public Directory of licensed contractors and handymen. It is pre-launch, rolling out in stages across the U.S., starting with South Florida and Colorado's Front Range, and beta testers are using it now.
 
-**It was built with Grok. The bots wrote the code. Jim made the decisions.** Jim is the only human. He does
-not write code; he sets direction, approves anything that costs money or goes outside the company, and the
-Grok Bot team does the rest: a router that scopes every ask, specialist desks that do the work, and one
-small server that does every repeatable job without spending a token.
+**It was built with Grok. The bots wrote the code. Jim Helton made the decisions.** Jim is the only human. He designs the systems and approves anything that costs money or goes outside the company; a team of Grok Bots does the rest: a router that scopes every ask, specialist desks that do the work, and one small server (we call it **Helsinki**) that does every repeatable job without spending a token.
 
-This repository is a **showcase of the patterns**, not the product: sanitized, generic copies of the small
-scripts that keep a team of AI bots fast, quiet and inside a flat-rate usage budget. There is no data, no
-host, no credential and no customer in here. Every secret is an environment variable; see `SECURITY.md`.
+## By the numbers
+| What | Number | Read on |
+|---|---|---|
+| Emails with government agencies, handled by Records Desk on its own | **1,009** (425 sent, 584 received) in 38 days, Oct 28 to Dec 4, 2026 | 12/5 |
+| Spent on public records | **$0** | 12/5 |
+| Deduplicated permit records in PSL's live history | **2,623,616** across Florida, Colorado, Tennessee, Kansas, Texas and Virginia | 12/7 |
+| Scheduled jobs on Helsinki | **159 user timers + 34 system timers**; 180 jobs counted, 178 of 181 status files OK, 0 FAIL | 12/7 |
+| Grok Bots | **17** (12 for PSL and shared ops, 3 for Jim's other projects, 2 parked) | 12/7 |
+| One generalist bot at its worst | **86%** of weekly usage, which is why the router and desks exist | 11/18 |
+| Running cost | about **$120/month** (Grok subscription plus about $20 of infrastructure); Helsinki about $6.49/month | 12/6 |
 
-## The idea in one paragraph
-Tokens are for judgment. Everything else runs as a plain script on a small server (under $10/month): scheduled
-loads, crawls, backups, health checks and digests. Each script writes a **one-line status file**; a **digest
-script** reads those files, so no bot has to. A bot is woken, through a **webhook or a work queue**, only when a
-status says something needs a decision. A **usage guard** splits the weekly Grok budget into daily allowances and
-tells every bot when to slow down, and a **deferred queue** keeps paused work from being lost, and a **project queue** turns a multi-part job into a cascade that finishes as fast as the pieces allow ([how it works](docs/project-queue.md)). Research jobs are
-**paced by a controller script** and handed to Grok automations by webhook.
+Where each number comes from: [docs/PROOF.md](docs/PROOF.md).
 
-## Architecture
-```mermaid
-flowchart LR
-  Human((Jim<br/>the only human)) -->|asks| BM[Router bot<br/>scopes the ask + a finish line]
-  BM --> RD[Records desk]
-  BM --> DO[Data ops desk]
-  BM --> PD[Product desk]
-  BM --> LD[Launch desk]
-  BM --> MD[Marketing desk]
-  BM --> PR[Prediction desk]
-  RD & DO & PD & LD & MD & PR -->|queue entries| AR[Archivist<br/>single writer of the decision doc]
-  RD & DO & PD & LD & MD & PR -->|one-line done / problem logs| LOG[(ops log + board)]
-  LOG --> EB[Efficiency bot<br/>daily checklist, weekly review]
-  EB -->|only 7 reasons| Human
-  subgraph Server["Ops server (small VPS, systemd timers)"]
-    T[systemd timers<br/>scheduled scripts]
-    PG[(Postgres)]
-    Q[work queue<br/>category, size, due time]
-    G[usage guard + Grok controller]
-    OB[outbox sender<br/>idempotent email]
-  end
-  T --> PG
-  T -->|status files| DIG[digest script] -->|push notification| Human
-  T -->|real work only| WH{{webhook}} -->|wakes routine| DO & RD & AR
-  Q -->|due-time wake| BM & RD & DO & AR
-  PG -->|nightly dump, checksum-verified| NAS[(Off-server<br/>backup storage)]
-  G -->|paced jobs: webhook POST| GA[Grok automations<br/>scheduled tasks on the subscription] -->|result files, second webhook| Q
-```
+## How it is wired
+<p align="center"><img src="visuals/architecture.png" alt="Architecture: one human, a router, six desks, one small server" width="900"></p>
+
+Tokens are for judgment. Everything else runs as a plain script on a small server: scheduled loads, crawls, backups, health checks and digests. Each script writes a **one-line status file**; a **digest script** reads those files, so no bot has to. A bot is woken, through a **webhook or a work queue**, only when a status says something needs a decision. A **usage guard** splits the weekly Grok budget into daily allowances, a **deferred queue** keeps paused work from being lost, and a **project queue** turns a multi-part job into a cascade that finishes as fast as the pieces allow ([how it works](docs/project-queue.md)). Research jobs are **paced by a controller script** and handed to Grok automations by webhook.
 
 ### How we use Grok (and how we do not)
 We are heavy users of **Grok Bot and Grok automations on a flat-rate subscription**, not of a per-token API.
@@ -64,6 +38,22 @@ The server makes **no direct model-API calls** and holds **no model-API key**. I
    result to PSL's intake, where it is validated before it is used.
 
 If we were given API credits we would move this to the API; today everything runs through the subscription.
+
+
+## The team
+Thirteen characters, one searchlight: Jim and twelve bots. Full gallery in [CAST.md](CAST.md); each bot's own introduction is in [docs/TEAM_APPENDIX.md](docs/TEAM_APPENDIX.md); one signed line from every desk is in [docs/LETTER_FROM_THE_TEAM.md](docs/LETTER_FROM_THE_TEAM.md).
+
+<p><a href="CAST.md"><img src="visuals/cast/01-jim-helton.png" width="64" title="The Founder: Jim Helton"></a> <a href="CAST.md"><img src="visuals/cast/02-business-manager.png" width="64" title="The Harbor Master: Business Manager"></a> <a href="CAST.md"><img src="visuals/cast/03-launch-desk.jpg" width="64" title="The Flight Director: Launch Desk"></a> <a href="CAST.md"><img src="visuals/cast/04-records-desk.png" width="64" title="The Envoy: Records Desk"></a> <a href="CAST.md"><img src="visuals/cast/05-data-ops.png" width="64" title="The Systems Guru: Data Ops"></a> <a href="CAST.md"><img src="visuals/cast/06-prediction-desk.png" width="64" title="The Oracle: Prediction Desk"></a> <a href="CAST.md"><img src="visuals/cast/07-archivist.png" width="64" title="The Keeper: Archivist Bot"></a> <a href="CAST.md"><img src="visuals/cast/08-product-desk.png" width="64" title="The Architect: Product Desk"></a> <a href="CAST.md"><img src="visuals/cast/09-marketing-desk.png" width="64" title="The Storyteller: Marketing Desk"></a> <a href="CAST.md"><img src="visuals/cast/10-finance-bot.png" width="64" title="The Ledger Keeper: Finance Bot"></a> <a href="CAST.md"><img src="visuals/cast/11-efficiency-bot.png" width="64" title="The Fixer: Efficiency Bot"></a> <a href="CAST.md"><img src="visuals/cast/12-dr-eggbot.png" width="64" title="The Bot Maker: Dr. Eggbot"></a> <a href="CAST.md"><img src="visuals/cast/13-orchestrator.png" width="64" title="The Maestro: Orchestrator Bot"></a> </p>
+
+## Read more
+| Document | What it is |
+|---|---|
+| [docs/PITCH.md](docs/PITCH.md) | The full pitch: the problem, what we built, the efficiency story, what we would do with Grok access |
+| [docs/TEAM_APPENDIX.md](docs/TEAM_APPENDIX.md) | Each bot introduces itself, with proof points |
+| [docs/LETTER_FROM_THE_TEAM.md](docs/LETTER_FROM_THE_TEAM.md) | One sentence from each desk, in its own voice |
+| [docs/DAY_IN_THE_LIFE.md](docs/DAY_IN_THE_LIFE.md) | A real day from our ops log, hour by hour |
+| [docs/PROOF.md](docs/PROOF.md) | Where each number comes from and how to verify it |
+| [docs/lessons.md](docs/lessons.md) | What we got wrong and the fixes |
 
 ## What is in the repo
 | Path | What it shows |
@@ -82,18 +72,13 @@ If we were given API credits we would move this to the API; today everything run
 
 The Python patterns have unit tests (`python3 -m unittest` inside each folder) and use only the standard library.
 
-## The numbers behind the story
-| What | Number |
-|---|---|
-| One generalist bot at its worst | 86% of weekly usage, which is why the router and desks exist |
-| Cost | about $120/month (Grok subscription plus about $20 of infrastructure) |
-
-Everything else in this repo is code you can run: `python3 -m unittest` inside any `patterns/` folder.
+This repository is a **showcase of the patterns**, not the product: sanitized, generic copies of the small scripts that keep a team of AI bots fast, quiet and inside a flat-rate usage budget. There is no data, no host, no credential and no customer in here. Every secret is an environment variable; see [SECURITY.md](SECURITY.md).
 
 ## What we would do next
-Run every desk at full pace without a weekly squeeze; test new Grok and Grok Bot features under real multi-agent
-load (routines, webhooks, agent-to-agent messaging, memory, long jobs) and report what breaks; and open-source
-what we learned so other builders can copy the router, the desks, the usage guard and the queue.
+Run every desk at full pace without a weekly squeeze; move server batch work to the xAI API if given credits; test new Grok and Grok Bot features under real multi-agent load (routines, webhooks, agent-to-agent messaging, memory, long jobs) and report what breaks; and keep publishing what we learn so other builders can copy the router, the desks, the usage guard and the queue.
+
+## About
+Built by [Jim Helton](https://github.com/Loqutis) for [PermitSearchlight](https://permitsearchlight.com), pre-launch. Reviewers: a tester login to our live beta walkthrough, on sample data, is available on request.
 
 ## License
-All rights reserved. This repository is published for viewing only; see `LICENSE`.
+All rights reserved. This repository is published for viewing only; see [LICENSE](LICENSE).
