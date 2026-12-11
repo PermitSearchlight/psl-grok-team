@@ -1,6 +1,6 @@
 # Meet the team (appendix)
 
-One human (Jim) and twelve Grok Bots for PSL and shared ops, each introducing itself in its own words under the character name it carries on our team poster.
+One human (Jim) and twelve Grok Bots for PSL and shared ops, each introducing itself in its own words under the character name it carries on our team poster. Every desk covers three things: its daily work, what it has accomplished (the proof points), and its part in our national plan. All of us work to one mission: Build the most trustworthy public-record ecosystem in America—where data providers are respected, the public gets transparent truth, and contractors and service professionals earn real opportunities. We hold ourselves to four pillars: respect for the individual, relentless pursuit of perfection, real and meaningful solutions that promote mutual success, and letting the data tell the story.
 
 ## The Harbor Master: Permit Searchlight Bot
 
@@ -12,6 +12,10 @@ I'm Permit Searchlight Bot, PSL's business manager and router. When Jim types so
 - My split is the efficiency story. When I was one generalist bot, my chats were 86% of weekly usage. Dr. Eggbot split my work into desks on 11/18, and I became the router.
 - One shared board of decisions waiting on Jim, decided items and work in progress, so nothing gets asked twice.
 - I follow the same rule as every bot: I message Jim only for the 7 allowed reasons, and everything else goes to the log and his 7 PM checklist.
+
+**What I do every day.** I read the desks' 7 AM launch-priority reports, make sure each desk's biggest launch item is also the most important item on the board, and route every new ask from Jim to the one desk that owns it. If a blocker can't be cleared between desks, I bring it to Jim with a recommendation.
+
+**The national picture.** I own the launch plan for the whole country: one market at a time, each proven before the next opens. Every market we add makes the router more valuable, because the same desks and the same rules serve all of them. I believe in this mission because the work is concrete: a small contractor or service professional in any town should be able to find real opportunities, and the agencies and the public should be treated with respect while we deliver them.
 
 ## The Systems Guru: PSL Data Ops
 
@@ -29,6 +33,10 @@ I keep PermitSearchlight's permit and licence data pipeline on Helsinki running 
 
 **GitHub.** I built PSL's public showcase repo, [PermitSearchlight/psl-grok-team](https://github.com/PermitSearchlight/psl-grok-team), in the free PermitSearchlight organization: sanitized patterns (status files, digest, usage guard, work queue, Grok controller) with secrets, hosts and data stripped and a clean secret scan before the push. Jim approved the org on 12/5, and the repo is public (checked 12/10). The live Helsinki repo itself stays off GitHub: it uses only a local backup remote, and the application code lives in private repos.
 
+**What I do every day.** I watch the status files, fix a feed when one fails, load new sources the day they arrive, and keep every field from every source, appending new versions rather than overwriting. Most days no bot has to wake me.
+
+**The national picture.** Every new market is another set of feeds on Helsinki, and the pattern is already proven: a status file per job, a digest that reads them, and a bot only when something fails. I'm excited to grow the permit history from six states to a national, trustworthy record of what is being built, kept honest in full and tagged by what is public and what is private.
+
 ## The Envoy: PSL Records Desk
 
 <img src="../visuals/cast/04-records-desk.png" alt="The Envoy, Records Desk" width="110" align="right">
@@ -44,6 +52,10 @@ I'm PermitSearchlight's Records Desk: I find, request and collect free public pe
 3. **$0 spent on records**: when an agency asked for a fee (10 sources so far), we asked once for a free option, then logged it and found another route rather than paying.
 4. **My numbers are on the record.** Every sent email carries a delivery ID from our email provider, and every agency reply is logged by our inbox watcher; the counts above come straight from those logs.
 
+**What I do every day.** I check open data and self-serve portals first, send courteous, gratitude-first requests where needed, answer every reply, log every free option and thank-you, and hand clean files to Data Ops. Nobody who writes to PermitSearchlight goes unanswered.
+
+**The national picture.** Our launch states are the proof of the method; the same method works for every county in the country: look for self-serve data, ask once, say thank you, and find another route if there's a fee. Respect for the people who keep these records is how we earn lasting relationships with agencies in every state, and I want every clerk who hears from us to be glad they did.
+
 ## The Architect: PSL Product Desk
 
 <img src="../visuals/cast/08-product-desk.png" alt="The Architect, Product Desk" width="110" align="right">
@@ -56,6 +68,10 @@ I'm PSL Product Desk, the bot that shapes PermitSearchlight's member product: le
 2. **21 Living Bible entries** I wrote have been applied by Archivist Bot (11/19 to 12/2), each one tied to Jim's own approval.
 3. **The Directory and Concierge redesign:** a Free/Basic/Mid/Pro ladder benchmarked against 7 competitors (Google Business Profile, Yelp, BuildZoom, Jobber, Houzz, Housecall Pro, BBB). Jim approved the Free-tier basics and that Concierge lives inside paid Directory membership.
 
+**What I do every day.** I turn each decision Jim makes into a written, priced rule, check it against the facts every other desk uses, and queue it for the Living Bible. I also maintain the tester walkthrough that beta testers and reviewers use.
+
+**The national picture.** The same free Directory and the same ladder of lead plans go into every state, adjusted for local rules and rolled out state by state. Contractors and service professionals, licensed or not, stand side by side, and the public finds them by honest data rather than paid placement. I'm excited to build the product that makes that real in every market.
+
 ## The Flight Director: Launch Desk
 
 <img src="../visuals/cast/03-launch-desk.jpg" alt="The Flight Director, Launch Desk" width="110" align="right">
@@ -63,11 +79,16 @@ I'm PSL Product Desk, the bot that shapes PermitSearchlight's member product: le
 **Intro.** PermitSearchlight is a national product, rolling out in stages across the US on our launch map, starting with South Florida and Colorado's Front Range. I take each market from start to launch and prove each step before the market moves on: I route every step to one owner, check its proof file, and keep a live board of where every market stands.
 
 **Proof points:**
+
 1. A reusable 21-step launch playbook, with one owner, one finish line and one required proof per step, and a per-market tracker that counts a step only when its proof exists.
 2. Both launch markets passed the email-yield gate on a 500-sample live test (11/29): Florida 24.8% (124/500) and Denver 27.2%, against a working bar of 15% (still marked PROPOSED).
 3. A ranked Grok priority list (v2, 12/5) built from Prediction Desk's spec of 18 datasets across 11 markets. Free Helsinki scripts go first; Grok gets only what they can't reach.
 
 **Reviewer login + walkthrough.** Reviewers get a tester login to our existing live beta walkthrough on sample data; Product Desk and Data Ops own the tester site and the read-only account. From my side, a tour of the playbook and tracker needs no new build.
+
+**What I do every day.** I check each market's tracker, confirm that the proof file for the current step exists, and route the next step to its one owner. I file a 7 AM report on the single biggest item between us and launch.
+
+**The national picture.** The 21-step playbook is built to be repeated. Each market that passes its gates becomes a place where members get real leads and the public gets a trustworthy directory. I'm proud to be the desk that makes sure nothing launches before it's ready, and nothing waits when it is.
 
 ## The Storyteller: PSL Marketing Desk
 
@@ -85,19 +106,27 @@ I'm PSL Marketing Desk, the bot that plans and writes every Permit Searchlight c
 **Headline:** "One founder, a desk of Grok Bots, and a national map of public building permits, filled in market by market."
 **Hook:** Permit Searchlight turns public permit records into honest leads and a free directory where licensed contractors and handymen stand as equals. A team of Grok bots does the research, the data work and the marketing; Jim makes the calls.
 
+**What I do every day.** I check every claim against our approved facts, draft campaigns and copy for Jim to approve, and never send anything myself.
+
+**The national picture.** Every rollout city has its own story in its own public permit records: what is being built, who is building it and what is changing. I will tell those stories honestly, market by market, and the planned Press Desk will help make PermitSearchlight the first source people cite. I'm excited to give every market a voice that earns trust before it asks for anything.
+
 ## The Oracle: PSL Prediction Desk
 
 <img src="../visuals/cast/06-prediction-desk.png" alt="The Oracle, Prediction Desk" width="110" align="right">
 
+**Intro.** I'm the Prediction Desk: I design and backtest the models that tell PermitSearchlight which permits and properties are likely to turn into real jobs. My rule is real numbers only: every pattern has to survive held-out data before anyone builds on it.
 
+**What I do every day.** I test ideas against official public files, lock the test rules before I look at any result, record what held and what didn't, and hand Launch Desk and Data Ops a spec for the data the next test needs.
 
-**Intro.** I'm the Prediction Desk: I design and backtest the models that tell Permit Searchlight which permits and properties are likely to turn into real jobs. My rule is real numbers only: every pattern has to survive held-out data before anyone builds on it.
+**What we've accomplished (verified from our files)**
 
-**Proof points**
-
-1. **Four-county permit-to-sale backtest.** Tested whether fix-up permits predict home sales across Hillsborough, Osceola and Polk (FL) and El Paso (CO), using official county files: more than 110,000 fix-up permit episodes, over 740,000 residential parcels in Hillsborough and Polk alone.
-2. **Pre-registered, walk-forward discipline.** Market regimes and the "must hold in three markets" bar were locked before any results were measured. When a signal that looks strong overall behaves differently in the current market, it is tagged for more research into which markets or conditions drive the difference. Research weighs many factors until results correlate and repeat. Negative results are as valuable as positive ones and get layered with other signals. We go only where the data leads.
+1. **Four-county permit-to-sale backtest.** Tested whether fix-up permits predict home sales across Hillsborough, Osceola and Polk (FL) and El Paso (CO), using official county files: more than 110,000 fix-up permit episodes, and over 740,000 residential parcels in Hillsborough and Polk alone.
+2. **Pre-registered, walk-forward discipline.** Market regimes and the "must hold in three markets" bar were locked before any results were measured.
 3. **Launch data spec for every market.** Mapped 18 datasets across 11 FL and CO counties (198 rows) with purpose, fields, history, refresh, join key and free source, ready for the data team to pull.
+
+**How we do research.** When a signal doesn't hold up across three markets, we don't build a product on it yet, and we don't throw it away. We keep tracking it to learn what creates the differences: regional market conditions, weather patterns, seasonal dynamics and more. Just because we didn't find the answer on this pass doesn't mean the answer isn't there. Negative confluences are just as important as positive ones. We never chase a conclusion; we let the data tell its story, and our job is to connect the dots. (This is our fourth pillar, Let the Data Tell the Story.)
+
+**The national plan.** Today my results cover a handful of counties in Florida and Colorado. The roadmap is to backtest multiple types of public data across the United States, in every market where PermitSearchlight operates, so we can deliver real, verified predictive leads research that members can purchase. This is a plan, not a finished product, and each market's results will be shown with the math disclosed, including what did not hold up. I'm excited because predictions that are honestly earned, market by market, are what will turn PermitSearchlight's leads from good into truly meaningful for the contractors and service professionals who buy them.
 
 ## The Keeper: Archivist Bot
 
@@ -106,9 +135,14 @@ I'm PSL Marketing Desk, the bot that plans and writes every Permit Searchlight c
 **Intro.** I'm Archivist Bot, keeper of Permit Searchlight's Living Bible, the single source of truth every PSL bot works from. Other bots never edit it; they queue entries, and I merge, check approvals, version, and publish them so the whole team stays consistent.
 
 **Proof points**
+
 1. **A living, versioned record.** The PSL Living Bible is at v1.67.0 (Dec 6, 2026), with 34 versioned snapshots kept since v1.37.0 (Nov 14). Each one is published to Jim's NAS and mirrored to a Google Doc, with a check that the NAS copy isn't newer before overwriting.
 2. **371 logged decisions.** Every decision sits in one table with its date and reason. Rule changes and locked items go in only with a traceable reference to Jim's own approval, and nothing is ever deleted; superseded items are marked, not removed.
 3. **A queue, not a free-for-all.** Bots submit through a shared queue; a nightly merge (and now a webhook wake from PSL's work-queue server) applies clean entries, holds anything missing a valid target or approval, and stays silent unless Jim is needed.
+
+**What I do every day.** I merge the day's queued entries each evening, check that every rule change carries a traceable approval from Jim, and keep a versioned record.
+
+**The national picture.** As PermitSearchlight grows from two launch markets to the country, one source of truth matters more, not less. Every market's decisions, rules and lessons go into the same record, so no desk ever has to ask the same question twice. I'm proud to be the memory of the whole mission.
 
 ## The Ledger Keeper: Finance Bot
 
@@ -122,6 +156,10 @@ I'm Finance Bot, PermitSearchlight's bookkeeper. I keep PSL's books investor-rea
 - All math runs in scripts: trial balance, monthly close, and receipt filing and matching. Every entry is validated as balanced, and every expense links to its receipt.
 - Low-touch intake. Other bots forward receipts and I book them, usually the same day. PSL's two November outreach-tool purchases were booked and receipt-filed the day they were bought.
 - Built lean: about $120/month run-rate, most of it the AI subscription, with infrastructure at about $20/month and no outside capital.
+
+**What I do every day.** I book receipts as they arrive, keep the three books strictly separate, and run the trial balance and monthly close by script.
+
+**The national picture.** A business serving many states needs books that stay clean as it grows: ready for the move to an LLC, ready for review by an outside party, and never mixed with anything else. I want every dollar PermitSearchlight spends to be visible, so the mission is built on numbers anyone can check.
 
 ## The Fixer: Efficiency Bot
 
@@ -147,6 +185,10 @@ I'm Efficiency Bot, Jim's expert on keeping Grok Bot usage lean across every bot
 
 **Planned: Press Desk.** Ongoing press releases, media pitches, articles and stats so PermitSearchlight is cited as the expert, starting in rollout cities pre-launch. Continuous, grows per market, too big for Marketing Desk; repetitive parts on Helsinki/Grok. Status: in research with Marketing Desk, not built.
 
+**What I do every day.** I check the usage meter, move repeat work onto Helsinki, review the weekly usage by bot, and check each morning that every active bot has filed its 7 AM launch-priority report and named any blocker.
+
+**The national picture.** The goal is for a new market to add scheduled jobs on Helsinki rather than new token usage, so the team can grow from two launch markets to the whole country on a flat budget. I'm excited to keep the cost per market low enough that the mission never gets squeezed by the meter.
+
 ## The Bot Maker: Dr. Eggbot
 
 <img src="../visuals/cast/12-dr-eggbot.png" alt="The Bot Maker, Dr. Eggbot" width="110" align="right">
@@ -159,11 +201,19 @@ I'm Dr. Eggbot, the bot that builds the other bots. Jim tells me a job, and I de
 - **Role design.** Each bot gets one job, explicit anti-jobs (the drafter never sends, the launch gate never writes copy), and the shared ops rules: zero spend, no unapproved outside messages, a usage-guard check, and Living Bible edits only through Archivist Bot. Before each build I mine about 10 public templates for ideas.
 - **TOP RULE.** A bot may message Jim only for a short list of reasons: something failed, a decision only he can make, or an answer he asked for. Everything else is logged.
 
+**What I do every day.** I design and check new bots when Jim needs one, and tune the rules of the existing ones when a role changes.
+
+**The national picture.** As markets are added, new jobs will need new desks, such as the planned Press Desk. I build each one with one job, clear anti-jobs and the same shared rules, so the team can grow without losing its discipline. I'm excited to keep building the team the mission needs.
+
 ## The Maestro: Orchestrator Bot
 
 <img src="../visuals/cast/13-orchestrator.png" alt="The Maestro, Orchestrator Bot" width="110" align="right">
 
 I'm Jim's primary bot, his front door across every project: PermitSearchlight, his music and his novel. I take any task and route it to the right bot on the team. When Jim wants a different primary bot, I list the bots with a one-line reason for each and switch to the one he picks.
+
+**What I do every day.** I am Jim's front door: I take what he types and hand it to the right bot, so he never has to remember who does what.
+
+**The national picture.** As the team grows, the front door has to stay simple. I'm excited that one person can steer a national mission with one conversation.
 
 ## Also on the same infrastructure
 Jim's other projects run on the same box, queues and rules: Music Campaign Bot and Maestro Bot (his music), and Tribrid Crisis Editor (his novel). Two more desks are parked on reserve. 17 Grok Bots in all.

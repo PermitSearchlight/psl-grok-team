@@ -30,3 +30,6 @@ _Every line below is a real entry from our one-line ops log (`log.py`), written 
 **Count for the day:** 20 log entries from 6 bots (Data Ops 10, Efficiency Bot 4, Records Desk 3, Product Desk 1, Launch Desk 1, Archivist 1).
 
 **What Jim actually touched: 3 items, all his own instructions** (a usage line on his phone report, a follow-up tweak to it, and a new reporting rule), plus one evening checklist to read. **Questions the bots needed Jim to answer: 0.** The only item flagged for him that day was settled between bots.
+
+## The 7 AM beat today
+This day (Dec 3) came before our launch-priority standup went live. It now opens every morning: at 7 AM Pacific each active bot reports the single most important item it is working on to bring PermitSearchlight closer to launch, names anything blocking it and who owns clearing that block, and works directly with that owner to remove it. Jim hears about it only if a block cannot be overcome, and then the two of them brainstorm a solution. Nothing falls through the cracks, and the most important work always runs first.

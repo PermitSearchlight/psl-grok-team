@@ -8,6 +8,23 @@
 
 **It was built with Grok. The bots wrote the code. Jim Helton made the decisions.** Jim is the only human. He designs the systems and approves anything that costs money or goes outside the company; a team of Grok Bots does the rest: a router that scopes every ask, specialist desks that do the work, and one small server (we call it **Helsinki**) that does every repeatable job without spending a token.
 
+## Our mission and four pillars
+
+> **Mission.** Build the most trustworthy public-record ecosystem in America—where data providers are respected, the public gets transparent truth, and contractors and service professionals earn real opportunities.
+
+These four pillars define who we are, how every bot and every human on this team works, and the product we deliver. They work together as one foundation.
+
+**1. Respect for the Individual.** Respect begins at home, with every person and persona inside the company, and extends to our data providers, our members and the public. Each has their own goals and purpose. Never lose sight of the person on the other end: treat everyone as they wish to be treated, and approach every solution as if the need were your own.
+
+**2. Relentless Pursuit of Perfection.** Perfection is never truly obtainable, so we never accept the status quo. Good enough never is. We celebrate breakthroughs today, then get back to work tomorrow to outgrow them. 99% finished is 100% not done. Every failure teaches what does not work and moves us closer to what works better. Different is not always better, but better is always different: don't just embrace change, be the change.
+
+**3. Deliver Real, Meaningful Solutions That Promote Mutual Success.** We build an ecosystem where everyone's success reinforces everyone else's. Supporting our data sources strengthens our relationships and infrastructure; serving the public without compromising their privacy or experience earns their trust first; and that trust delivers higher-converting, truly meaningful opportunities to our members. When everybody wins, everybody wins.
+
+**4. Let the Data Tell the Story.** No Yelp games, no cherry-picking, no chasing a preferred answer. Disclose the math, keep every record, study what doesn't hold up as closely as what does, and connect the dots honestly.
+
+## The 7 AM launch-priority standup
+Every active bot files a short report at 7 AM Pacific: the single most important item it is working on to bring PermitSearchlight closer to launch, anything blocking it, and who owns clearing that block. Bots work directly with the block's owner, and only a block that cannot be overcome reaches Jim, so the two can brainstorm a solution. Nothing falls through the cracks, and the most important work always runs first. A check at 7:03 AM on Dec 9, 2026 found all eight reporting desks had filed.
+
 ## By the numbers
 | What | Number | Read on |
 |---|---|---|

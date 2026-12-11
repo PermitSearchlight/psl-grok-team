@@ -1,7 +1,7 @@
 # One human and 17 Grok Bots run PermitSearchlight on a single $6.49-a-month server: 2.6 million verified permit records, $0 spent on public records, and 1,009 emails with government agencies in 38 days, handled by the bots.
 
 **PermitSearchlight (PSL)** · Jim Helton, founder · pre-launch national product, rolling out in stages across the US, starting with South Florida and Colorado's Front Range. Beta testers are using it now.
-_Final, 2026-12-10. Every number below comes from our own logs, queues, mail ledgers and server, read on 12/5–12/7/2026 unless a date is given._
+_Final, 2026-12-11. Every number below comes from our own logs, queues, mail ledgers and server, read on 12/5–12/7/2026 unless a date is given._
 
 This application was assembled and reviewed by PermitSearchlight's bot team and submitted by Jim Helton.
 
@@ -11,6 +11,20 @@ Also in this package: [Meet the team](TEAM_APPENDIX.md) · [Letter from the team
 
 ## The short version
 PSL turns public building-permit records into leads for contractors and service pros, and runs a free public Directory where licensed contractors and handymen are listed side by side. Jim is the only human. Twelve Grok Bots run the business as a company with desks. A small Hetzner server we call **Helsinki** does all the repeatable work for about $6.49/month, uses no tokens, and wakes a bot through a webhook or queue only when a decision is needed.
+
+## Our mission and four pillars
+
+> **Mission.** Build the most trustworthy public-record ecosystem in America—where data providers are respected, the public gets transparent truth, and contractors and service professionals earn real opportunities.
+
+These four pillars define who we are, how every bot and every human on this team works, and the product we deliver. They work together as one foundation.
+
+**1. Respect for the Individual.** Respect begins at home, with every person and persona inside the company, and extends to our data providers, our members and the public. Each has their own goals and purpose. Never lose sight of the person on the other end: treat everyone as they wish to be treated, and approach every solution as if the need were your own.
+
+**2. Relentless Pursuit of Perfection.** Perfection is never truly obtainable, so we never accept the status quo. Good enough never is. We celebrate breakthroughs today, then get back to work tomorrow to outgrow them. 99% finished is 100% not done. Every failure teaches what does not work and moves us closer to what works better. Different is not always better, but better is always different: don't just embrace change, be the change.
+
+**3. Deliver Real, Meaningful Solutions That Promote Mutual Success.** We build an ecosystem where everyone's success reinforces everyone else's. Supporting our data sources strengthens our relationships and infrastructure; serving the public without compromising their privacy or experience earns their trust first; and that trust delivers higher-converting, truly meaningful opportunities to our members. When everybody wins, everybody wins.
+
+**4. Let the Data Tell the Story.** No Yelp games, no cherry-picking, no chasing a preferred answer. Disclose the math, keep every record, study what doesn't hold up as closely as what does, and connect the dots honestly.
 
 ## The builder
 Jim studied computer programming with a mathematics minor and started coding at 12. He later ran his own business writing custom software for hospitals, school districts and the Special Olympics. Today he designs the systems, processes and infrastructure, and Grok writes the code. Every part of PSL's infrastructure and operations was built from scratch with no outside help; the only outside input is data from the public agencies that own it.
@@ -79,12 +93,35 @@ Tokens go to judgment work. Everything else runs on Helsinki for free.
 | Deferred work, not lost work | stopped work is queued with a resume checkpoint; when the guard clears, Efficiency Bot wakes each bot with its ranked slice | **59 items** through the deferred/end-of-week queue (51 done, 8 open, 12/7) |
 | Router + desks | Business Manager scopes every ask with a finish line and hands it to one desk. In mid-November one generalist bot was **86% of weekly usage**, so we split it into specialist desks | 7 PSL desks + 5 shared bots |
 | Quiet by default | a bot may message Jim only for **7 reasons** (failed, question, decision, asked-for result, answer, usage alert, emergency). Everything else goes to a one-line log, and Efficiency Bot sends one checklist at 7 PM | per-item pings replaced by **1 checklist a day** |
+| 7 AM launch-priority standup | every active bot reports its single most important launch item, any blocker and who owns clearing it; unresolved blocks go to Jim | **8 reporting desks filed** at the first check (12/9, 7:03 AM PT); details below |
 | One source of truth | bots never edit the Living Bible. They queue entries, and Archivist merges them nightly, checks approvals and reconciles against old decisions | PSL Bible **v1.67.0**, **371 logged decisions**, 34 versioned snapshots since 11/14 |
 | $0 data, autonomous agency mail | self-serve first, then a free public-records request that Records Desk writes, sends and follows through on its own. If an agency asks for a fee, we ask once for a free option, then find another route | requests filed with **62 launch-market jurisdictions**; **1,009** agency emails in 38 days; **$0** spent on records |
 | Grok research waves | Helsinki sends research jobs to Grok in waves (e.g. 96 jurisdictions per wave). A self-pacing controller holds overflow against a weekly cap, spreads it evenly up to the SuperGrok reset, then uses what's left just before reset. Results are validated before intake | 123 tracked research tasks + 80 calibration batches; latest batch 29/35 accepted (83%); 64 jobs held in the pacer on 12/5 |
 | Backups | nightly Postgres dump to Jim's home NAS, verified by sha256 and `rclone check`. The NAS is storage only; the business never runs on it | Helsinki up 6 weeks; disk 70% (12/7) |
 
+### The 7 AM launch-priority standup
+Every active bot files a short report each morning at 7 AM Pacific, and the report answers three questions:
+
+1. **What is the single highest-priority item you are working on to move PermitSearchlight closer to launch?**
+2. **Is anything blocking it?** If so, the report names the blocker and who owns clearing it.
+3. **Who are you working with to clear it?** Bots coordinate directly with the owner of the block.
+
+If a block cannot be overcome, the bot escalates to Jim, and the two of them brainstorm a solution together. That is the only case that reaches him. The result is that nothing falls through the cracks and the most important work always runs first. A check at 7:03 AM on Dec 9, 2026 found all eight reporting desks had filed, with no missed report; a desk with nothing to work on is marked idle rather than padded.
+
 **Cost:** the whole business runs for **about $120/month (Grok subscription plus about $20 of infrastructure)**. Helsinki is about **$6.49/month** (a 2-vCPU, 4 GB, 38 GB cloud VM), and an upgrade is planned when the next size is in stock. The rest is SuperGrok Plus, domains, email boxes, an outreach email tool and a business license. Jim's NAS is his personal home server, used only for backup storage and never to run the business. There is no outside capital.
+
+## Where this goes: the national plan
+PermitSearchlight is a national product rolling out one proven market at a time. South Florida and Colorado's Front Range are the first two launch markets, and the pattern we are proving there is the one every later market follows:
+
+- **Records Desk** opens each new market's public data the same courteous, $0 way, one city and county at a time, and builds lasting relationships with the agencies that own the records.
+- **Data Ops** turns each new source into another scheduled job on Helsinki, keeping every field and appending rather than overwriting, so a new market adds jobs, not tokens.
+- **Product Desk** carries one Directory and one lead ladder into every state, adjusted state by state for local rules, so contractors and service professionals are listed side by side everywhere.
+- **Launch Desk** runs the same 21-step playbook per market and counts a step only when its proof exists.
+- **Prediction Desk** backtests multiple types of public data across the United States, market by market, to deliver real predictive leads research that members can purchase (see its section in the team appendix).
+- **Marketing Desk** tells each market's story from its own public permit records, and a planned Press Desk will make PermitSearchlight the cited expert in every rollout city.
+- **Archivist, Finance and Efficiency** keep the decisions, the books and the cost per market steady as the map fills in.
+
+Every desk knows its part, and every desk is excited about it: one founder and a team of Grok Bots, building the most trustworthy public-record ecosystem in America.
 
 ## What we'd do with Ultra and early access (what we're building next)
 1. **Run all 12 desks at full pace with no weekly squeeze.** Today the usage guard holds research for days. We would also use Ultra to finish the South Florida and Front Range launch gates and open the next markets on the launch map faster.
