@@ -12,19 +12,21 @@ Also in this package: [Meet the team](TEAM_APPENDIX.md) · [Letter from the team
 ## The short version
 PSL turns public building-permit records into leads for contractors and service pros, and runs a free public Directory where licensed contractors and handymen are listed side by side. Jim is the only human. Twelve Grok Bots run the business as a company with desks. A small Hetzner server we call **Helsinki** does all the repeatable work for about $6.49/month, uses no tokens, and wakes a bot through a webhook or queue only when a decision is needed.
 
-## Our mission and four pillars
+## Our mission and five pillars
 
 > **Mission.** Build the most trustworthy public-record ecosystem in America—where data providers are respected, the public gets transparent truth, and contractors and service professionals earn real opportunities.
 
-These four pillars define who we are, how every bot and every human on this team works, and the product we deliver. They work together as one foundation.
+These five pillars define who we are, how every bot and every human on this team works, and the product we deliver. They work together as one foundation.
 
-**1. Respect for the Individual.** Respect begins at home, with every person and persona inside the company, and extends to our data providers, our members and the public. Each has their own goals and purpose. Never lose sight of the person on the other end: treat everyone as they wish to be treated, and approach every solution as if the need were your own.
+**1. Integrity Above All Else.** Integrity drives everything we do—not just when it's easy, but especially when it's difficult. The true test of integrity comes when making the most difficult decisions. There should never be a question or a dilemma as to what the right path is.
 
-**2. Relentless Pursuit of Perfection.** Perfection is never truly obtainable, so we never accept the status quo. Good enough never is. We celebrate breakthroughs today, then get back to work tomorrow to outgrow them. 99% finished is 100% not done. Every failure teaches what does not work and moves us closer to what works better. Different is not always better, but better is always different: don't just embrace change, be the change.
+**2. Respect for the Individual.** Respect begins at home, with every person and persona inside the company, and extends to our data providers, our members and the public. Each has their own goals and purpose. Never lose sight of the person on the other end: treat everyone as they wish to be treated, and approach every solution as if the need were your own.
 
-**3. Deliver Real, Meaningful Solutions That Promote Mutual Success.** We build an ecosystem where everyone's success reinforces everyone else's. Supporting our data sources strengthens our relationships and infrastructure; serving the public without compromising their privacy or experience earns their trust first; and that trust delivers higher-converting, truly meaningful opportunities to our members. When everybody wins, everybody wins.
+**3. Relentless Pursuit of Perfection.** Perfection is never truly obtainable, so we never accept the status quo. Good enough never is. We celebrate breakthroughs today, then get back to work tomorrow to outgrow them. 99% finished is 100% not done. Every failure teaches what does not work and moves us closer to what works better. Different is not always better, but better is always different: don't just embrace change, be the change.
 
-**4. Let the Data Tell the Story.** No Yelp games, no cherry-picking, no chasing a preferred answer. Disclose the math, keep every record, study what doesn't hold up as closely as what does, and connect the dots honestly.
+**4. Deliver Real, Meaningful Solutions That Promote Mutual Success.** We build an ecosystem where everyone's success reinforces everyone else's. Supporting our data sources strengthens our relationships and infrastructure; serving the public without compromising their privacy or experience earns their trust first; and that trust delivers higher-converting, truly meaningful opportunities to our members. When everybody wins, everybody wins.
+
+**5. Let the Data Tell the Story.** No Yelp games, no cherry-picking, no chasing a preferred answer. Disclose the math, keep every record, study what doesn't hold up as closely as what does, and connect the dots honestly.
 
 ## The builder
 Jim studied computer programming with a mathematics minor and started coding at 12. He later ran his own business writing custom software for hospitals, school districts and the Special Olympics. Today he designs the systems, processes and infrastructure, and Grok writes the code. Every part of PSL's infrastructure and operations was built from scratch with no outside help; the only outside input is data from the public agencies that own it.
