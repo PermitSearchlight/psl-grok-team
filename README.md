@@ -92,6 +92,8 @@ The Python patterns have unit tests (`python3 -m unittest` inside each folder) a
 This repository is a **showcase of the patterns**, not the product: sanitized, generic copies of the small scripts that keep a team of AI bots fast, quiet and inside a flat-rate usage budget. There is no data, no host, no credential and no customer in here. Every secret is an environment variable; see [SECURITY.md](SECURITY.md).
 
 ## What we would do next
+Also planned for the near future: a Legal Research Desk (not yet live, and not counted among our 17 active Grok Bots) to research federal, state and local rules across all 50 states and DC and prepare citation-backed briefs for outside human legal counsel before we enter each new market.
+
 Run every desk at full pace without a weekly squeeze; move server batch work to the xAI API if given credits; test new Grok and Grok Bot features under real multi-agent load (routines, webhooks, agent-to-agent messaging, memory, long jobs) and report what breaks; and keep publishing what we learn so other builders can copy the router, the desks, the usage guard and the queue.
 
 ## About

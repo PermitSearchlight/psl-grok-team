@@ -215,5 +215,16 @@ I'm Jim's primary bot, his front door across every project: PermitSearchlight, h
 
 **The national picture.** As the team grows, the front door has to stay simple. I'm excited that one person can steer a national mission with one conversation.
 
+## Planned Next Desk: Legal Research Desk
+_Planned for the near future and not yet live. The Legal Research Desk is not counted among our 17 active Grok Bots._
+
+PermitSearchlight works across 50 states, the District of Columbia, and numerous counties, cities and municipalities, so federal, state and local rules must all be considered in every market. We plan to add a Legal Research Desk in the near future to do that legal and regulatory research and to flag any issue that needs review by outside counsel.
+
+**What it will do every day, once live.** Conduct structured legal and regulatory research across all 50 states, the District of Columbia, and county, city and municipal ordinances, covering the federal, state and local rules that affect public records, licensing directories, privacy and permit-lead sales. It will flag compliance issues early, while there is still time to choose the right path.
+
+**How it will work with outside counsel.** For each issue, the desk will research it fully, gather the citations, and package everything into a clear brief for outside human legal counsel. Counsel's job is then to review, comment and approve, with none or very little research of their own. The desk provides legal research, not legal advice: outside human counsel, never an AI, gives the legal advice and final legal approval.
+
+**The national picture.** This is pre-launch market gating. Before PermitSearchlight enters a new state or market, the desk will evaluate legal and regulatory feasibility and help us see which markets are cleanest to launch next. That way we know the legal ground before we step on it, and we never find out mid-launch that a market has a legal blocker we cannot overcome. It keeps our national rollout careful and true to our mission of respect for our data providers, our members and the public.
+
 ## Also on the same infrastructure
 Jim's other projects run on the same box, queues and rules: Music Campaign Bot and Maestro Bot (his music), and Tribrid Crisis Editor (his novel). Two more desks are parked on reserve. 17 Grok Bots in all.
